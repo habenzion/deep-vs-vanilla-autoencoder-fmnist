@@ -46,4 +46,5 @@ A hierarchical approach to learn abstract representations.
 *(Tip: Add a screenshot of your reconstruction results here!)*
 
 ---
+Developed with ❤️ by Haben Eyasu
 
